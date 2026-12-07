@@ -26,7 +26,7 @@ Build strong foundations in Artificial Intelligence, Machine Learning, Deep Lear
 - [x] Python Fundamentals
 - [x] Python OOP
 - [x] NumPy
-- [ ] Pandas
+- [x] Pandas
 - [ ] Data Visualization
 - [ ] Mathematics for Machine Learning
 - [ ] Machine Learning
