@@ -28,6 +28,8 @@ Build strong foundations in Artificial Intelligence, Machine Learning, Deep Lear
 - [x] NumPy
 - [x] Pandas
 - [ ] Data Visualization
+      1. [x] Matplotlib
+      2. [x] Seaborn 
 - [ ] Mathematics for Machine Learning
 - [ ] Machine Learning
 - [ ] Deep Learning
