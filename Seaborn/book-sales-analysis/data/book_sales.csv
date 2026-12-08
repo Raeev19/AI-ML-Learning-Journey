@@ -1,0 +1,101 @@
+Book_ID,Book_Title,Author,Genre,Price,Units_Sold,Rating,Publication_Year,Sales_Date,Revenue
+1,The Silent Forest,Ava Bennett,Mystery,349,128,4.3,2021,2025-01-05,44672
+2,Beyond the Stars,Noah Carter,Science Fiction,499,96,4.6,2023,2025-01-08,47904
+3,A Little Garden,Mia Thompson,Fiction,299,175,4.1,2019,2025-01-12,52325
+4,Python Made Simple,Ethan Brooks,Technology,599,142,4.7,2024,2025-01-15,85058
+5,The Last Kingdom,Isla Morgan,Fantasy,449,110,4.5,2020,2025-01-19,49390
+6,Hidden Truths,Liam Foster,Thriller,399,154,4.2,2022,2025-01-23,61446
+7,Mindful Mornings,Sophia Reed,Self-Help,279,188,4.4,2021,2025-01-27,52452
+8,World of Numbers,Lucas Hayes,Education,525,87,4.0,2018,2025-02-02,45675
+9,The Blue Umbrella,Amelia Price,Fiction,250,210,4.2,2017,2025-02-06,52500
+10,Ocean Secrets,Oliver James,Mystery,375,132,4.5,2023,2025-02-10,49500
+11,Digital Future,Charlotte King,Technology,650,105,4.6,2025,2025-02-14,68250
+12,Dragon's Promise,Henry Scott,Fantasy,475,118,4.7,2022,2025-02-18,56050
+13,The Long Road Home,Harper Lewis,Fiction,325,163,4.1,2016,2025-02-22,52975
+14,Atomic Habits for Students,Jack Turner,Self-Help,399,240,4.8,2024,2025-02-26,95760
+15,Code Quest,Evelyn Ward,Technology,550,121,4.3,2023,2025-03-03,66550
+16,The Midnight Call,James Baker,Thriller,425,145,4.4,2021,2025-03-07,61625
+17,Stars and Galaxies,Abigail Adams,Science,575,92,4.5,2020,2025-03-11,52900
+18,The Paper Bridge,Benjamin Hill,Fiction,275,198,3.9,2015,2025-03-15,54450
+19,History Revisited,Emily Green,History,450,83,4.1,2019,2025-03-19,37350
+20,The Puzzle Room,Daniel Nelson,Mystery,350,167,4.6,2022,2025-03-23,58450
+21,Learning SQL,Ella Mitchell,Technology,525,136,4.5,2024,2025-03-27,71400
+22,The Winter Crown,Matthew Roberts,Fantasy,499,101,4.3,2018,2025-04-01,50399
+23,Speak with Confidence,Grace Phillips,Self-Help,299,205,4.4,2022,2025-04-04,61295
+24,The Final Signal,Sebastian Campbell,Science Fiction,475,129,4.2,2021,2025-04-08,61275
+25,Algebra Essentials,Chloe Parker,Education,399,114,4.0,2020,2025-04-12,45486
+26,Shadows at Noon,David Evans,Thriller,375,159,4.3,2023,2025-04-16,59625
+27,The Art of Cooking,Lily Edwards,Cooking,550,98,4.6,2019,2025-04-20,53900
+28,Small Town Stories,Joseph Collins,Fiction,325,186,4.2,2017,2025-04-24,60450
+29,Machine Learning Basics,Sofia Stewart,Technology,699,144,4.8,2025,2025-04-28,100656
+30,The Lost Map,Samuel Morris,Adventure,425,152,4.4,2022,2025-05-02,64600
+31,Quiet Confidence,Aria Rogers,Self-Help,275,221,4.5,2021,2025-05-06,60775
+32,Planet Earth,Owen Cook,Science,475,107,4.3,2016,2025-05-10,50825
+33,The Glass Key,Scarlett Bailey,Mystery,399,139,4.1,2020,2025-05-14,55461
+34,Legends of Ember,Wyatt Rivera,Fantasy,525,116,4.7,2024,2025-05-18,60900
+35,Modern Economics,Victoria Cooper,Business,599,89,4.2,2019,2025-05-22,53311
+36,The Hidden Path,Carter Richardson,Adventure,350,172,4.3,2023,2025-05-26,60200
+37,Data Science Handbook,Penelope Cox,Technology,750,133,4.7,2025,2025-05-30,99750
+38,Letters to Tomorrow,John Howard,Fiction,299,194,4.0,2018,2025-06-03,58006
+39,The Healthier Plate,Riley Brooks,Cooking,425,123,4.4,2022,2025-06-07,52275
+40,Code of Silence,Levi Bennett,Thriller,449,148,4.5,2021,2025-06-11,66452
+41,A Brief World History,Nora Gray,History,499,95,4.2,2017,2025-06-15,47405
+42,The Silver Compass,Julian James,Fantasy,475,127,4.6,2023,2025-06-19,60325
+43,Deep Workdays,Hannah Watson,Self-Help,350,232,4.7,2024,2025-06-23,81200
+44,Introduction to Statistics,Isaac Brooks,Education,425,108,4.1,2019,2025-06-27,45900
+45,Red Planet Rising,Layla Kelly,Science Fiction,525,137,4.4,2022,2025-07-01,71925
+46,The Empty House,Gabriel Sanders,Mystery,375,161,4.3,2020,2025-07-05,60375
+47,Business Fundamentals,Zoey Bennett,Business,650,102,4.5,2023,2025-07-09,66300
+48,The Mountain Trail,Anthony Ross,Adventure,399,176,4.2,2016,2025-07-13,70224
+49,Everyday Baking,Stella Henderson,Cooking,325,143,4.6,2021,2025-07-17,46475
+50,Python Projects,Dylan Coleman,Technology,575,189,4.8,2025,2025-07-21,108675
+51,The Forgotten Diary,Violet Jenkins,Thriller,399,155,4.1,2018,2025-07-25,61845
+52,Ocean of Dreams,Lincoln Perry,Fiction,299,207,4.3,2022,2025-07-29,61893
+53,Physics in Motion,Aurora Powell,Education,475,99,4.2,2020,2025-08-02,47025
+54,The Crown of Ash,Ezra Long,Fantasy,550,112,4.5,2024,2025-08-06,61600
+55,Think Clearly,Savannah Patterson,Self-Help,325,218,4.6,2023,2025-08-10,70850
+56,The Quantum Door,Thomas Hughes,Science Fiction,625,91,4.7,2021,2025-08-14,56875
+57,Murder at Maple Lane,Lucy Flores,Mystery,425,147,4.4,2019,2025-08-18,62475
+58,The Startup Playbook,Christopher Washington,Business,699,119,4.5,2025,2025-08-22,83181
+59,Wild Trails,Paisley Butler,Adventure,375,164,4.1,2017,2025-08-26,61500
+60,Flavors of Home,Andrew Simmons,Cooking,450,131,4.5,2022,2025-08-30,58950
+61,The Memory Code,Brooklyn Foster,Thriller,475,158,4.3,2023,2025-09-03,75050
+62,The Little Bookshop,Nathan Gonzales,Fiction,275,225,4.4,2015,2025-09-07,61875
+63,AI for Everyone,Claire Bryant,Technology,725,173,4.8,2025,2025-09-11,125425
+64,The Ancient World,Aaron Alexander,History,525,86,4.0,2018,2025-09-15,45150
+65,The Emerald Tower,Audrey Russell,Fantasy,499,125,4.6,2020,2025-09-19,62375
+66,Focus Better,Christopher Griffin,Self-Help,299,239,4.7,2024,2025-09-23,71461
+67,The Final Frontier,Bella Diaz,Science Fiction,575,106,4.4,2022,2025-09-27,60950
+68,Numbers Made Easy,Jonathan Hayes,Education,350,151,4.1,2019,2025-10-01,52850
+69,The Vanishing Guest,Skylar Myers,Mystery,399,169,4.5,2021,2025-10-05,67431
+70,Leadership Today,Charles Ford,Business,625,97,4.3,2020,2025-10-09,60625
+71,Across the Desert,Genesis Hamilton,Adventure,425,157,4.2,2023,2025-10-13,66725
+72,Vegetarian Kitchen,Christian Graham,Cooking,399,138,4.5,2017,2025-10-17,55062
+73,Learning Pandas,Naomi Sullivan,Technology,550,194,4.7,2024,2025-10-21,106700
+74,The Night Train,Mila Wallace,Thriller,449,162,4.4,2022,2025-10-25,72738
+75,A Place to Begin,Easton Woods,Fiction,325,201,4.1,2016,2025-10-29,65325
+76,Biology Explained,Elena Cole,Education,475,117,4.3,2021,2025-11-02,55575
+77,The Fire Within,Robert West,Fantasy,525,134,4.6,2023,2025-11-06,70350
+78,The Power of Routine,Sarah Jordan,Self-Help,350,246,4.8,2025,2025-11-10,86100
+79,Galactic Mission,Adrian Owens,Science Fiction,599,122,4.5,2019,2025-11-14,73078
+80,The Secret Archive,Alice Reynolds,Mystery,425,181,4.6,2024,2025-11-18,76925
+81,Marketing Basics,Dominic Fisher,Business,575,111,4.2,2018,2025-11-22,63825
+82,Into the Wild Hills,Ruby Ellis,Adventure,399,174,4.3,2020,2025-11-26,69426
+83,Desserts Made Easy,Miles Harrison,Cooking,375,149,4.6,2023,2025-11-30,55875
+84,Practical Machine Learning,Ivy Gibson,Technology,799,158,4.9,2025,2025-12-04,126242
+85,The Broken Clock,Eli McDonald,Thriller,425,171,4.3,2021,2025-12-08,72675
+86,Summer at Willow Bay,Luna Cruz,Fiction,299,216,4.4,2019,2025-12-12,64584
+87,Chemistry Around Us,Axel Marshall,Education,450,126,4.2,2022,2025-12-16,56700
+88,The Moonlit Kingdom,Daisy Ortiz,Fantasy,550,141,4.7,2025,2025-12-20,77550
+89,Build Your Future,Kai Gomez,Self-Help,325,228,4.5,2020,2025-12-24,74100
+90,Signals from Space,Freya Murray,Science Fiction,625,115,4.6,2024,2025-12-28,71875
+91,The Crimson Note,Jasper Freeman,Mystery,399,177,4.4,2022,2025-03-05,70623
+92,The Creative Mind,Sienna Wells,Self-Help,375,203,4.5,2021,2025-04-09,76125
+93,Modern Web Development,Caleb Webb,Technology,675,147,4.7,2023,2025-05-13,99225
+94,The Road to Everest,Madeline Simpson,Adventure,475,159,4.3,2018,2025-06-17,75525
+95,The Art of Negotiation,Hudson Stevens,Business,599,104,4.4,2024,2025-07-22,62296
+96,The Garden Notebook,Piper Tucker,Fiction,275,190,4.0,2017,2025-08-25,52250
+97,Data Structures Demystified,Roman Porter,Technology,625,182,4.8,2025,2025-09-29,113750
+98,The Haunted Lighthouse,Eleanor Hunter,Mystery,449,166,4.5,2020,2025-10-18,74534
+99,Healthy Meals Daily,Micah Hicks,Cooking,399,153,4.4,2022,2025-11-12,61047
+100,The Last Experiment,Ariana Crawford,Science Fiction,575,139,4.6,2025,2025-12-30,79925
