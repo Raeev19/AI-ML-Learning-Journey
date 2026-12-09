@@ -177,3 +177,29 @@ plt.savefig("plots/monthly_sales_trend.png")
 plt.show()
 plt.close()
 
+# Calculate Revenue
+df["Revenue"] = df["Price"] * df["Units_Sold"]
+
+print("\nCalculated Revenue:")
+print(df[["Book_Title", "Price", "Units_Sold", "Revenue"]].head())
+
+# Calculate Total Revenue
+total_revenue = df["Revenue"].sum()
+
+print("\nTotal Revenue: ₹", total_revenue)
+
+# Average Book Price
+print("Average Book Price:", df["Price"].mean())
+
+# Total Units Sold
+print("Total Units Sold:", df["Units_Sold"].sum())
+
+# Average Rating
+print("Average Rating:", df["Rating"].mean())
+
+# Highest Revenue Book
+best_book = df.loc[df["Revenue"].idxmax()]
+
+print("\nHighest Revenue Book:")
+print(best_book[["Book_Title", "Revenue"]])
+
