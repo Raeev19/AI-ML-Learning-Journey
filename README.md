@@ -23,17 +23,33 @@ Build strong foundations in Artificial Intelligence, Machine Learning, Deep Lear
 
 ## 📚 Learning Roadmap
 
+### 🐍 Python & Data Science
 - [x] Python Fundamentals
 - [x] Python OOP
 - [x] NumPy
 - [x] Pandas
-- [ ] Data Visualization
-      1. [x] Matplotlib
-      2. [x] Seaborn 
+- [x] Data Visualization (Matplotlib, Seaborn)
+
+### ⚙️ Backend Development
+- [x] Backend Fundamentals (HTTP, REST, JSON)
+- [x] CRUD Operations
+- [x] Student Management System (Python + JSON)
+- [ ] FastAPI
+- [ ] Pydantic & Data Validation
+- [ ] PostgreSQL & SQL
+- [ ] SQLAlchemy & ORM
+- [ ] Authentication & Authorization
+- [ ] Docker & Deployment
+- [ ] ML Model Prediction API
+
+### 🧮 Mathematics & Machine Learning
 - [ ] Mathematics for Machine Learning
+- [ ] Exploratory Data Analysis (EDA)
 - [ ] Machine Learning
 - [ ] Deep Learning
 - [ ] PyTorch
+
+### 🧠 Advanced AI
 - [ ] NLP & Transformers
 - [ ] Large Language Models (LLMs)
 - [ ] RAG & AI Agents
